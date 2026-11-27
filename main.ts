@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 // A single emoji, 1-8 characters: my dream vacation in one glyph.
 // A palm tree is generic holiday clip-art; a desert island is the whole
 // dream in one glyph — a specific place to escape to, a postcard at a glance.
+// Why it wins: one glyph, one place, no words needed — the trip sells itself.
 const ENTRY = "🏝";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
